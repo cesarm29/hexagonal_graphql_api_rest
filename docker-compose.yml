@@ -1,0 +1,10 @@
+version: '3.9'
+services:
+  hexagonal_graphql_api_rest:
+    build: .
+    container_name: graphql_hexagonal_graphql_api_rest
+    ports:
+      - 4000:4000
+    volumes:
+      - .:/app
+    command: ["npm", "start"]
